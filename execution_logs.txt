@@ -1,0 +1,5 @@
+terraform init - Success
+terraform plan - 2 resources to add
+terraform apply - 2 resources created
+terraform state list - showed docker_image and docker_container
+terraform destroy - 2 resources destroyed
